@@ -1,0 +1,16 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xg boost
+joblib
+json
+pca
+linear regression
+logistic regression
+decision tree
+random forest
+jupyter
+ipykernel
+scipy
