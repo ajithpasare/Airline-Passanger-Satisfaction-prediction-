@@ -197,7 +197,7 @@ The prediction results depend on dataset quality, preprocessing techniques, and 
 
 👩‍💻 Author
 
-Airline Customer satisfaction Prediction - Internship Prohect
+Airline Customer satisfaction Prediction - Internship Project
 
 🚀 Future Enhancements
 
