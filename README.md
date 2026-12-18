@@ -128,7 +128,7 @@ Airline-Customer-Satisfaction-Prediction/
 
 1. Clone the Repository
 
-git clone https://github.com/Ajithpasare/Airline-Passenger-Satisfaction-Prediction.git
+git clone https://github.com/ajithpasare/Airline-Passenger-Satisfaction-Prediction.git
 
 2. Navigate to the Project Folder
 
