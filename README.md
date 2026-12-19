@@ -199,14 +199,6 @@ The prediction results depend on dataset quality, preprocessing techniques, and 
 
 Airline Customer satisfaction Prediction - Internship Project
 
-🚀 Future Enhancements
-
-- Develop a user-friendly web application.
-- Integrate the model with Flask.
-- Build an interactive passenger satisfaction dashboard.
-- Improve prediction performance through model optimization.
-- Provide real-time passenger satisfaction analysis.
-
 🏷️ Repository Topics
 
 "Python" "Machine-Learning" "Data-Science" "Airline-Passenger-Satisfaction" "Data-Analysis" "EDA" "Classification" "Scikit-Learn"
